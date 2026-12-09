@@ -1,0 +1,6 @@
+﻿alternative,MAV,rank,Performance,Cost,Acceptability
+BWRX-300 reference,0.5807,4,0.2085,0.1958,0.1764
+BWRX-300 reinforced,0.5853,3,0.2085,0.1941,0.1827
+NuScale (IHX),0.6064,2,0.1402,0.2164,0.2499
+Xe-100,0.5672,5,0.2201,0.1805,0.1667
+Gas-fired boilers,0.7884,1,0.2888,0.2218,0.2778

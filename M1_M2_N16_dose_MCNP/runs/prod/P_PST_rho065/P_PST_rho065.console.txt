@@ -1,0 +1,43 @@
+          Code Name & Version = mcnp6, 6.3.0, production
+          Copyright Triad National Security, LLC/LANL/DOE - see LICENSE file
+  
+     _/      _/        _/_/_/       _/      _/       _/_/_/         _/_/_/ 
+    _/_/  _/_/      _/             _/_/    _/       _/    _/     _/        
+   _/  _/  _/      _/             _/  _/  _/       _/_/_/       _/_/_/     
+  _/      _/      _/             _/    _/_/       _/           _/    _/    
+ _/      _/        _/_/_/       _/      _/       _/             _/_/       
+  
+ mcnp6 ver=6.3.0, ld=01/26/23  10/31/26 14:33:35                   
+Source version = release/6.3-55762725c4
+  comment.  Physics models disabled.
+ comment. using random number generator  2, initial seed = 1                   
+ 
+  warning.     1 energy bins of tally       15 are below energy cutoff.
+  comment.  threading will be used when possible in portions of mcnp6.
+  comment.  threading will be used for n/p/e table physics.
+  comment.  threading will generally not be used for model physics.
+ imcn   is done
+
+  warning.  material        4 has been set to a conductor.
+  warning.  material        7 has been set to a conductor.
+
+ ctm =        0.00   nrn =                 0
+ dump    1 on file P_PST_rho065.r   nps =           0   coll =                0
+ xact   is done
+
+ cp0 =   0.01
+      run terminated when    21000106  particle histories were done.
+
+ =====>      66.33 M histories/hr    (based on wall-clock time in mcrun)
+
+
+  warning.  tally        5 tfc bin did not pass  1 of 10 statistical checks.
+  warning.  tally       15 tfc bin did not pass  1 of 10 statistical checks.
+  warning.     2 of   2 tallies did not pass all 10 statistical checks.
+  warning.     2 of   2 tallies had bins with large relative errors.
+
+ ctm =      378.71   nrn =       27883460445
+ dump    2 on file P_PST_rho065.r   nps =    21000106   coll =        250044997
+ tally data written to file P_PST_rho065.m
+ mcrun  is done
+

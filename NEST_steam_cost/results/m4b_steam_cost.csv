@@ -1,0 +1,13 @@
+﻿source,steam,delivered heat GJ/t,LUEC US$/MWh,LUAC,LUOM,LUFC,electricity forgone MWh/t,electricity forgone US$/t,equipment US$/t,line US$/t,total US$/t,P5,P95,US$/GJ,break-even gas US$/MMBtu,P5,P95,break-even CO2 with gas at US$12 (US$/t)
+BWRX-300 (PST),"4.69 MPa, saturated",2.3567,148.251,112.024,21.904,14.324,0.226,33.465,1.367,0.370,35.202,32.127,44.027,14.937,13.633,11.627,16.131,27.6
+NuScale US460 (IHX),"2.30 MPa, 274 °C",2.5122,149.844,112.024,21.904,15.917,0.215,32.206,1.457,0.440,34.103,31.023,42.937,13.575,12.340,10.315,14.581,5.7
+Xe-100 (back-pressure turbine),"5.0 MPa, 387 °C",2.7237,163.927,112.024,21.904,30.000,0.252,41.364,1.580,0.500,43.443,39.975,55.034,15.950,14.595,12.433,17.538,43.8
+"gas-fired boiler, US$5/MMBtu, CO2 US$0/t",headers (mean 2398 kJ/kg),2.3981,21.044 (US$/MWh(th)),,,,,,,,14.019,,,5.846
+"gas-fired boiler, US$5/MMBtu, CO2 US$50/t",headers (mean 2398 kJ/kg),2.3981,32.264 (US$/MWh(th)),,,,,,,,21.493,,,8.962
+"gas-fired boiler, US$5/MMBtu, CO2 US$100/t",headers (mean 2398 kJ/kg),2.3981,43.484 (US$/MWh(th)),,,,,,,,28.967,,,12.079
+"gas-fired boiler, US$12/MMBtu, CO2 US$0/t",headers (mean 2398 kJ/kg),2.3981,47.583 (US$/MWh(th)),,,,,,,,31.697,,,13.218
+"gas-fired boiler, US$12/MMBtu, CO2 US$50/t",headers (mean 2398 kJ/kg),2.3981,58.803 (US$/MWh(th)),,,,,,,,39.171,,,16.334
+"gas-fired boiler, US$12/MMBtu, CO2 US$100/t",headers (mean 2398 kJ/kg),2.3981,70.023 (US$/MWh(th)),,,,,,,,46.646,,,19.451
+"gas-fired boiler, US$20/MMBtu, CO2 US$0/t",headers (mean 2398 kJ/kg),2.3981,77.913 (US$/MWh(th)),,,,,,,,51.902,,,21.643
+"gas-fired boiler, US$20/MMBtu, CO2 US$50/t",headers (mean 2398 kJ/kg),2.3981,89.133 (US$/MWh(th)),,,,,,,,59.376,,,24.759
+"gas-fired boiler, US$20/MMBtu, CO2 US$100/t",headers (mean 2398 kJ/kg),2.3981,100.353 (US$/MWh(th)),,,,,,,,66.850,,,27.876

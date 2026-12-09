@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+
+# MCNP: restart files and campaign stages not published (see README, Section 7)
+*.r
+runs/pilot/
+runs/geotest/
+runs/simple/
+runs/_substituidos/
+runs/speeds.json
+runs/name_style.txt
+runs/postprocess_log.txt
+
+# temporary files of the NEST step and Office lock files
+NEST_steam_cost/results/_nest_*.json
+~$*

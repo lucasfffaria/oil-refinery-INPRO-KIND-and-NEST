@@ -1,0 +1,146 @@
+[
+    {
+        "0": 30,
+        "1": 35,
+        "item": "PeriodGas5_CO2_0",
+        "id": "Reactor_0"
+    },
+    {
+        "0": 0,
+        "1": 0,
+        "item": "Gas5_CO2_0",
+        "id": "Reactor_0"
+    },
+    {
+        "0": 30,
+        "1": 35,
+        "item": "PeriodGas5_CO2_50",
+        "id": "Reactor_14ed4"
+    },
+    {
+        "0": 0,
+        "1": 0,
+        "item": "Gas5_CO2_50",
+        "id": "Reactor_14ed4"
+    },
+    {
+        "0": 30,
+        "1": 35,
+        "item": "PeriodGas5_CO2_100",
+        "id": "Reactor_c1774"
+    },
+    {
+        "0": 0,
+        "1": 0,
+        "item": "Gas5_CO2_100",
+        "id": "Reactor_c1774"
+    },
+    {
+        "0": 30,
+        "1": 35,
+        "item": "PeriodGas12_CO2_0",
+        "id": "Reactor_7c710"
+    },
+    {
+        "0": 0,
+        "1": 0,
+        "item": "Gas12_CO2_0",
+        "id": "Reactor_7c710"
+    },
+    {
+        "0": 30,
+        "1": 35,
+        "item": "PeriodGas12_CO2_50",
+        "id": "Reactor_5c8fb"
+    },
+    {
+        "0": 0,
+        "1": 0,
+        "item": "Gas12_CO2_50",
+        "id": "Reactor_5c8fb"
+    },
+    {
+        "0": 30,
+        "1": 35,
+        "item": "PeriodGas12_CO2_100",
+        "id": "Reactor_f7dca"
+    },
+    {
+        "0": 0,
+        "1": 0,
+        "item": "Gas12_CO2_100",
+        "id": "Reactor_f7dca"
+    },
+    {
+        "0": 30,
+        "1": 35,
+        "item": "PeriodGas20_CO2_0",
+        "id": "Reactor_b52ab"
+    },
+    {
+        "0": 0,
+        "1": 0,
+        "item": "Gas20_CO2_0",
+        "id": "Reactor_b52ab"
+    },
+    {
+        "0": 30,
+        "1": 35,
+        "item": "PeriodGas20_CO2_50",
+        "id": "Reactor_5d3e7"
+    },
+    {
+        "0": 0,
+        "1": 0,
+        "item": "Gas20_CO2_50",
+        "id": "Reactor_5d3e7"
+    },
+    {
+        "0": 30,
+        "1": 35,
+        "item": "PeriodGas20_CO2_100",
+        "id": "Reactor_e7288"
+    },
+    {
+        "0": 0,
+        "1": 0,
+        "item": "Gas20_CO2_100",
+        "id": "Reactor_e7288"
+    },
+    {
+        "0": 30,
+        "1": 35,
+        "item": "PeriodGas12_expensive_boiler",
+        "id": "Reactor_0d821"
+    },
+    {
+        "0": 0,
+        "1": 0,
+        "item": "Gas12_expensive_boiler",
+        "id": "Reactor_0d821"
+    },
+    {
+        "0": 30,
+        "1": 35,
+        "item": "PeriodSteam_equip",
+        "id": "Reactor_a87a2"
+    },
+    {
+        "0": 0,
+        "1": 0,
+        "item": "Steam_equip",
+        "id": "Reactor_a87a2"
+    },
+    {
+        "0": 30,
+        "1": 35,
+        "item": "PeriodSteam_equip_expensive",
+        "id": "Reactor_dc695"
+    },
+    {
+        "0": 0,
+        "1": 0,
+        "item": "Steam_equip_expensive",
+        "id": "Reactor_dc695"
+    }
+]

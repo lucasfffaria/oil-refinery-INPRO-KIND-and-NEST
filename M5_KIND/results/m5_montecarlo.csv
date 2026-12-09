@@ -1,0 +1,6 @@
+﻿alternative,P(first of 5),P(first among SMRs),mean rank
+BWRX-300 reference,0.002,0.105,3.48
+BWRX-300 reinforced,0.012,0.174,3.15
+NuScale (IHX),0.024,0.486,3.32
+Xe-100,0.039,0.235,3.86
+Gas-fired boilers,0.922,,1.19

@@ -1,0 +1,22 @@
+scenario,mass_t,cloud_mass_t,assumption,yield,W_TNT_t,R_6p9kPa_m
+"LPG sphere 3,180 m3 (20,000 bbl, D = 18.2 m)",1460,788.2,cloud = 2 x flash,class I (5 %),410.1,1337
+"LPG sphere 3,180 m3 (20,000 bbl, D = 18.2 m)",1460,788.2,cloud = 2 x flash,class II (10 %),820.3,1685
+"LPG sphere 3,180 m3 (20,000 bbl, D = 18.2 m)",1460,788.2,cloud = 2 x flash,class III/BLEVE (15 %),1230,1929
+"LPG sphere 3,180 m3 (20,000 bbl, D = 18.2 m)",1460,1460,cloud = whole inventory,class I (5 %),759.5,1642
+"LPG sphere 3,180 m3 (20,000 bbl, D = 18.2 m)",1460,1460,cloud = whole inventory,class II (10 %),1519,2069
+"LPG sphere 3,180 m3 (20,000 bbl, D = 18.2 m)",1460,1460,cloud = whole inventory,class III/BLEVE (15 %),2279,2369
+"LPG sphere 8,180 m3 (D = 25 m, 1972 accident report)",3755,2027,cloud = 2 x flash,class I (5 %),1055,1832
+"LPG sphere 8,180 m3 (D = 25 m, 1972 accident report)",3755,2027,cloud = 2 x flash,class II (10 %),2110,2309
+"LPG sphere 8,180 m3 (D = 25 m, 1972 accident report)",3755,2027,cloud = 2 x flash,class III/BLEVE (15 %),3165,2643
+"LPG sphere 8,180 m3 (D = 25 m, 1972 accident report)",3755,3755,cloud = whole inventory,class I (5 %),1954,2250
+"LPG sphere 8,180 m3 (D = 25 m, 1972 accident report)",3755,3755,cloud = whole inventory,class II (10 %),3908,2835
+"LPG sphere 8,180 m3 (D = 25 m, 1972 accident report)",3755,3755,cloud = whole inventory,class III/BLEVE (15 %),5861,3245
+process-unit VCE (1 t in the cloud),1,1,cloud mass,class I (5 %),0.5204,144.8
+process-unit VCE (1 t in the cloud),1,1,cloud mass,class II (10 %),1.041,182.4
+process-unit VCE (1 t in the cloud),1,1,cloud mass,class III/BLEVE (15 %),1.561,208.8
+process-unit VCE (10 t in the cloud),10,10,cloud mass,class I (5 %),5.204,311.9
+process-unit VCE (10 t in the cloud),10,10,cloud mass,class II (10 %),10.41,393
+process-unit VCE (10 t in the cloud),10,10,cloud mass,class III/BLEVE (15 %),15.61,449.9
+process-unit VCE (30 t in the cloud),30,30,cloud mass,class I (5 %),15.61,449.9
+process-unit VCE (30 t in the cloud),30,30,cloud mass,class II (10 %),31.22,566.8
+process-unit VCE (30 t in the cloud),30,30,cloud mass,class III/BLEVE (15 %),46.83,648.8

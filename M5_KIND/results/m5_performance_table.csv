@@ -1,0 +1,9 @@
+﻿objective,area,indicator,abbr,goal,domain,min,max,BWRX-300 reference,BWRX-300 reinforced,NuScale (IHX),Xe-100,Gas-fired boilers,source
+Performance,Non-electric applications,Steam served without supplementary firing (% of demand),D.1,max,global,0.0,100.0,84.00000000000001,84.00000000000001,51.0,100.0,100.0,M4 + Barrancabermeja split by header
+Performance,Site infrastructure,Minimum distance from the refinery (km),D.2,min,global,0.0,3.245,2.369,2.369,2.369,2.369,0.0,M1–M3 (domain: up to the largest M3 stand-off distance)
+Performance,Site infrastructure,"Window width, dmax - dmin (km)",D.3,max,global,0.0,25.0,13.8,13.8,9.8,9.28,11.65,"M1–M4 (100 kg/s, gas at US$12; gas-fired boilers with the d_max of the Xe-100 steam)"
+Cost,Economics,Levelized cost of the delivered heat (US$/GJ),C.1,min,global,5.846,27.876,14.937,15.045,13.575,15.95,13.218,"M4b with NEST 5.2 (power credit + equipment + line; NES-2 + shielding at US$1,500/m³; gas: boiler at US$12/MMBtu, no CO2 price; domain: gas steam from US$5 with no CO2 price to US$20 with US$100/t)"
+Acceptability,Environment,Distance to 0.1 mSv/a of N-16 (km),A.1,min,global,0.0,2.369,0.349,0.083,0.0,0.0,0.0,"M1 + M2 (f = 0.4, NWC, full occupancy; domain: up to the M3 stand-off distance)"
+Acceptability,Environment,CO2 avoided (Mt/a),A.2,max,global,0.0,0.4384,0.3608,0.3608,0.2182,0.4384,0.0,"Energy balance (gas-fired boiler, η = 0.90)"
+Acceptability,Safety,Barriers between reactor coolant and refinery steam,A.3,max,global,1.0,2.0,1.0,1.0,2.0,1.0,2.0,"Design (gas: no radioactive source, best value)"
+Acceptability,Maturity,Design and licensing stage (1-5),A.4,max,global,1.0,5.0,4.0,4.0,3.0,3.0,5.0,Status in Oct. 2026 (see README)

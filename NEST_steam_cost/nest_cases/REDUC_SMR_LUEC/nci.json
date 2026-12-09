@@ -1,0 +1,110 @@
+[
+    {
+        "1": -1,
+        "2": -2,
+        "item": "PeriodBWRX300",
+        "id": "Reactor_0"
+    },
+    {
+        "1": 0,
+        "2": 0,
+        "item": "BWRX300",
+        "id": "Reactor_0"
+    },
+    {
+        "1": -1,
+        "2": -2,
+        "item": "PeriodBWRX300_INLadvanced",
+        "id": "Reactor_8fbee"
+    },
+    {
+        "1": 0,
+        "2": 0,
+        "item": "BWRX300_INLadvanced",
+        "id": "Reactor_8fbee"
+    },
+    {
+        "1": -1,
+        "2": -2,
+        "item": "PeriodBWRX300_INLconservative",
+        "id": "Reactor_ec619"
+    },
+    {
+        "1": 0,
+        "2": 0,
+        "item": "BWRX300_INLconservative",
+        "id": "Reactor_ec619"
+    },
+    {
+        "1": -1,
+        "2": -2,
+        "item": "PeriodNuScale",
+        "id": "Reactor_87047"
+    },
+    {
+        "1": 0,
+        "2": 0,
+        "item": "NuScale",
+        "id": "Reactor_87047"
+    },
+    {
+        "1": -1,
+        "2": -2,
+        "item": "PeriodNuScale_INLadvanced",
+        "id": "Reactor_05872"
+    },
+    {
+        "1": 0,
+        "2": 0,
+        "item": "NuScale_INLadvanced",
+        "id": "Reactor_05872"
+    },
+    {
+        "1": -1,
+        "2": -2,
+        "item": "PeriodNuScale_INLconservative",
+        "id": "Reactor_2a47f"
+    },
+    {
+        "1": 0,
+        "2": 0,
+        "item": "NuScale_INLconservative",
+        "id": "Reactor_2a47f"
+    },
+    {
+        "1": -1,
+        "2": -2,
+        "item": "PeriodXe100",
+        "id": "Reactor_5adeb"
+    },
+    {
+        "1": 0,
+        "2": 0,
+        "item": "Xe100",
+        "id": "Reactor_5adeb"
+    },
+    {
+        "1": -1,
+        "2": -2,
+        "item": "PeriodXe100_INLadvanced",
+        "id": "Reactor_a7cbf"
+    },
+    {
+        "1": 0,
+        "2": 0,
+        "item": "Xe100_INLadvanced",
+        "id": "Reactor_a7cbf"
+    },
+    {
+        "1": -1,
+        "2": -2,
+        "item": "PeriodXe100_INLconservative",
+        "id": "Reactor_87b77"
+    },
+    {
+        "1": 0,
+        "2": 0,
+        "item": "Xe100_INLconservative",
+        "id": "Reactor_87b77"
+    }
+]

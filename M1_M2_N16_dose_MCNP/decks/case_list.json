@@ -1,0 +1,943 @@
+{
+ "photons_per_decay": 0.73123,
+ "n16_half_life_s": 7.13,
+ "n16_lines": [
+  [
+   6.12863,
+   0.67
+  ],
+  [
+   7.11515,
+   0.049
+  ],
+  [
+   2.7415,
+   0.0082
+  ],
+  [
+   2.8222,
+   0.0013
+  ],
+  [
+   1.7549,
+   0.00121
+  ],
+  [
+   8.8693,
+   0.00076
+  ],
+  [
+   1.9547,
+   0.00038
+  ],
+  [
+   6.9155,
+   0.00038
+  ]
+ ],
+ "receptors": [
+  {
+   "label": "Y+0025",
+   "line": "+y",
+   "d_m": 25,
+   "x": 0.0,
+   "y": 6350.0,
+   "z": 100.0,
+   "d_from_TB_wall_m": 46.0
+  },
+  {
+   "label": "Y+0050",
+   "line": "+y",
+   "d_m": 50,
+   "x": 0.0,
+   "y": 8850.0,
+   "z": 100.0,
+   "d_from_TB_wall_m": 71.0
+  },
+  {
+   "label": "Y+0075",
+   "line": "+y",
+   "d_m": 75,
+   "x": 0.0,
+   "y": 11350.0,
+   "z": 100.0,
+   "d_from_TB_wall_m": 96.0
+  },
+  {
+   "label": "Y+0100",
+   "line": "+y",
+   "d_m": 100,
+   "x": 0.0,
+   "y": 13850.0,
+   "z": 100.0,
+   "d_from_TB_wall_m": 121.0
+  },
+  {
+   "label": "Y+0150",
+   "line": "+y",
+   "d_m": 150,
+   "x": 0.0,
+   "y": 18850.0,
+   "z": 100.0,
+   "d_from_TB_wall_m": 171.0
+  },
+  {
+   "label": "Y+0200",
+   "line": "+y",
+   "d_m": 200,
+   "x": 0.0,
+   "y": 23850.0,
+   "z": 100.0,
+   "d_from_TB_wall_m": 221.0
+  },
+  {
+   "label": "Y+0300",
+   "line": "+y",
+   "d_m": 300,
+   "x": 0.0,
+   "y": 33850.0,
+   "z": 100.0,
+   "d_from_TB_wall_m": 321.0
+  },
+  {
+   "label": "Y+0400",
+   "line": "+y",
+   "d_m": 400,
+   "x": 0.0,
+   "y": 43850.0,
+   "z": 100.0,
+   "d_from_TB_wall_m": 421.0
+  },
+  {
+   "label": "Y+0500",
+   "line": "+y",
+   "d_m": 500,
+   "x": 0.0,
+   "y": 53850.0,
+   "z": 100.0,
+   "d_from_TB_wall_m": 521.0
+  },
+  {
+   "label": "Y+0700",
+   "line": "+y",
+   "d_m": 700,
+   "x": 0.0,
+   "y": 73850.0,
+   "z": 100.0,
+   "d_from_TB_wall_m": 721.0
+  },
+  {
+   "label": "Y+1000",
+   "line": "+y",
+   "d_m": 1000,
+   "x": 0.0,
+   "y": 103850.0,
+   "z": 100.0,
+   "d_from_TB_wall_m": 1021.0
+  },
+  {
+   "label": "Y+1500",
+   "line": "+y",
+   "d_m": 1500,
+   "x": 0.0,
+   "y": 153850.0,
+   "z": 100.0,
+   "d_from_TB_wall_m": 1521.0
+  },
+  {
+   "label": "Y-0025",
+   "line": "-y",
+   "d_m": 25,
+   "x": 0.0,
+   "y": -4250.0,
+   "z": 100.0,
+   "d_from_TB_wall_m": 25.0
+  },
+  {
+   "label": "Y-0050",
+   "line": "-y",
+   "d_m": 50,
+   "x": 0.0,
+   "y": -6750.0,
+   "z": 100.0,
+   "d_from_TB_wall_m": 50.0
+  },
+  {
+   "label": "Y-0100",
+   "line": "-y",
+   "d_m": 100,
+   "x": 0.0,
+   "y": -11750.0,
+   "z": 100.0,
+   "d_from_TB_wall_m": 100.0
+  },
+  {
+   "label": "Y-0200",
+   "line": "-y",
+   "d_m": 200,
+   "x": 0.0,
+   "y": -21750.0,
+   "z": 100.0,
+   "d_from_TB_wall_m": 200.0
+  },
+  {
+   "label": "Y-0300",
+   "line": "-y",
+   "d_m": 300,
+   "x": 0.0,
+   "y": -31750.0,
+   "z": 100.0,
+   "d_from_TB_wall_m": 300.0
+  },
+  {
+   "label": "Y-0500",
+   "line": "-y",
+   "d_m": 500,
+   "x": 0.0,
+   "y": -51750.0,
+   "z": 100.0,
+   "d_from_TB_wall_m": 500.0
+  },
+  {
+   "label": "Y-0700",
+   "line": "-y",
+   "d_m": 700,
+   "x": 0.0,
+   "y": -71750.0,
+   "z": 100.0,
+   "d_from_TB_wall_m": 700.0
+  },
+  {
+   "label": "Y-1000",
+   "line": "-y",
+   "d_m": 1000,
+   "x": 0.0,
+   "y": -101750.0,
+   "z": 100.0,
+   "d_from_TB_wall_m": 1000.0
+  },
+  {
+   "label": "X+0025",
+   "line": "+x",
+   "d_m": 25,
+   "x": 6000.0,
+   "y": 0.0,
+   "z": 100.0,
+   "d_from_TB_wall_m": 25.0
+  },
+  {
+   "label": "X+0050",
+   "line": "+x",
+   "d_m": 50,
+   "x": 8500.0,
+   "y": 0.0,
+   "z": 100.0,
+   "d_from_TB_wall_m": 50.0
+  },
+  {
+   "label": "X+0100",
+   "line": "+x",
+   "d_m": 100,
+   "x": 13500.0,
+   "y": 0.0,
+   "z": 100.0,
+   "d_from_TB_wall_m": 100.0
+  },
+  {
+   "label": "X+0200",
+   "line": "+x",
+   "d_m": 200,
+   "x": 23500.0,
+   "y": 0.0,
+   "z": 100.0,
+   "d_from_TB_wall_m": 200.0
+  },
+  {
+   "label": "X+0300",
+   "line": "+x",
+   "d_m": 300,
+   "x": 33500.0,
+   "y": 0.0,
+   "z": 100.0,
+   "d_from_TB_wall_m": 300.0
+  },
+  {
+   "label": "X+0500",
+   "line": "+x",
+   "d_m": 500,
+   "x": 53500.0,
+   "y": 0.0,
+   "z": 100.0,
+   "d_from_TB_wall_m": 500.0
+  },
+  {
+   "label": "X+0700",
+   "line": "+x",
+   "d_m": 700,
+   "x": 73500.0,
+   "y": 0.0,
+   "z": 100.0,
+   "d_from_TB_wall_m": 700.0
+  },
+  {
+   "label": "X+1000",
+   "line": "+x",
+   "d_m": 1000,
+   "x": 103500.0,
+   "y": 0.0,
+   "z": 100.0,
+   "d_from_TB_wall_m": 1000.0
+  },
+  {
+   "label": "E+0100",
+   "line": "+y@30m",
+   "d_m": 100,
+   "x": 0.0,
+   "y": 13850.0,
+   "z": 3000.0,
+   "d_from_TB_wall_m": 121.0
+  },
+  {
+   "label": "E+0200",
+   "line": "+y@30m",
+   "d_m": 200,
+   "x": 0.0,
+   "y": 23850.0,
+   "z": 3000.0,
+   "d_from_TB_wall_m": 221.0
+  },
+  {
+   "label": "E+0300",
+   "line": "+y@30m",
+   "d_m": 300,
+   "x": 0.0,
+   "y": 33850.0,
+   "z": 3000.0,
+   "d_from_TB_wall_m": 321.0
+  },
+  {
+   "label": "E+0500",
+   "line": "+y@30m",
+   "d_m": 500,
+   "x": 0.0,
+   "y": 53850.0,
+   "z": 3000.0,
+   "d_from_TB_wall_m": 521.0
+  }
+ ],
+ "spectra_receptors": [
+  {
+   "label": "S+0050",
+   "d_m": 50,
+   "x": 0.0,
+   "y": 8850.0,
+   "z": 100.0
+  },
+  {
+   "label": "S+0100",
+   "d_m": 100,
+   "x": 0.0,
+   "y": 13850.0,
+   "z": 100.0
+  },
+  {
+   "label": "S+0200",
+   "d_m": 200,
+   "x": 0.0,
+   "y": 23850.0,
+   "z": 100.0
+  },
+  {
+   "label": "S+0500",
+   "d_m": 500,
+   "x": 0.0,
+   "y": 53850.0,
+   "z": 100.0
+  },
+  {
+   "label": "S+1000",
+   "d_m": 1000,
+   "x": 0.0,
+   "y": 103850.0,
+   "z": 100.0
+  }
+ ],
+ "spec_bins_MeV": [
+  0.02,
+  0.05,
+  0.1,
+  0.15,
+  0.2,
+  0.3,
+  0.4,
+  0.5,
+  0.6,
+  0.8,
+  1.0,
+  1.25,
+  1.5,
+  2.0,
+  2.5,
+  3.0,
+  4.0,
+  5.0,
+  6.0,
+  6.2,
+  7.0,
+  7.2,
+  9.0
+ ],
+ "variants": {
+  "base": {
+   "Rv": 60,
+   "Wv": 90,
+   "roof": "L",
+   "Rp": 60,
+   "Wp": 60
+  },
+  "Rv00": {
+   "Rv": 0,
+   "Wv": 90,
+   "roof": "L",
+   "Rp": 60,
+   "Wp": 60
+  },
+  "Rv30": {
+   "Rv": 30,
+   "Wv": 90,
+   "roof": "L",
+   "Rp": 60,
+   "Wp": 60
+  },
+  "Rv90": {
+   "Rv": 90,
+   "Wv": 90,
+   "roof": "L",
+   "Rp": 60,
+   "Wp": 60
+  },
+  "Wv60": {
+   "Rv": 60,
+   "Wv": 60,
+   "roof": "L",
+   "Rp": 60,
+   "Wp": 60
+  },
+  "Wv120": {
+   "Rv": 60,
+   "Wv": 120,
+   "roof": "L",
+   "Rp": 60,
+   "Wp": 60
+  },
+  "Rv60roofH": {
+   "Rv": 60,
+   "Wv": 90,
+   "roof": "H",
+   "Rp": 60,
+   "Wp": 60
+  },
+  "Rv00roofH": {
+   "Rv": 0,
+   "Wv": 90,
+   "roof": "H",
+   "Rp": 60,
+   "Wp": 60
+  },
+  "Rp30": {
+   "Rv": 60,
+   "Wv": 90,
+   "roof": "L",
+   "Rp": 30,
+   "Wp": 60
+  },
+  "Rp90": {
+   "Rv": 60,
+   "Wv": 90,
+   "roof": "L",
+   "Rp": 90,
+   "Wp": 60
+  },
+  "Wp30": {
+   "Rv": 60,
+   "Wv": 90,
+   "roof": "L",
+   "Rp": 60,
+   "Wp": 30
+  },
+  "Wp90": {
+   "Rv": 60,
+   "Wv": 90,
+   "roof": "L",
+   "Rp": 60,
+   "Wp": 90
+  },
+  "Rp90Wp120": {
+   "Rv": 60,
+   "Wv": 90,
+   "roof": "L",
+   "Rp": 90,
+   "Wp": 120
+  },
+  "Rp120Wp120": {
+   "Rv": 60,
+   "Wv": 90,
+   "roof": "L",
+   "Rp": 120,
+   "Wp": 120
+  },
+  "LPrho030": {
+   "Rv": 60,
+   "Wv": 90,
+   "roof": "L",
+   "Rp": 60,
+   "Wp": 60,
+   "lp_rho": 0.3
+  },
+  "TB90roofH": {
+   "Rv": 60,
+   "Wv": 90,
+   "roof": "H",
+   "Rp": 60,
+   "Wp": 60,
+   "tbw": 90
+  },
+  "PSTrho065": {
+   "Rv": 60,
+   "Wv": 90,
+   "roof": "L",
+   "Rp": 60,
+   "Wp": 60,
+   "pst_rho": 0.65
+  }
+ },
+ "geometry_cm": {
+  "world_r": 250000.0,
+  "world_ztop": 150000.0,
+  "soil_zbot": -100.0,
+  "tb_x": [
+   -3500.0,
+   3500.0
+  ],
+  "tb_y": [
+   -1750.0,
+   1750.0
+  ],
+  "tb_h": 2800.0,
+  "tb_wall": 30.0,
+  "roof_L": 1.0,
+  "roof_H": 30.0,
+  "slab_z": [
+   1200.0,
+   1300.0
+  ],
+  "cav_x": [
+   -3300.0,
+   -900.0
+  ],
+  "cav_y": [
+   -1000.0,
+   1000.0
+  ],
+  "cav_z": [
+   1300.0,
+   2100.0
+  ],
+  "hp_x": [
+   -2500.0,
+   -1700.0
+  ],
+  "hp_yc": 0.0,
+  "hp_zc": 1650.0,
+  "hp_r_rotor": 50.0,
+  "hp_r_in": 135.0,
+  "hp_r_out": 150.0,
+  "msr_x": [
+   -3100.0,
+   -1500.0
+  ],
+  "msr_yc": 650.0,
+  "msr_zc": 1650.0,
+  "msr_r_in": 156.0,
+  "msr_r_out": 160.0,
+  "msl_x": [
+   -3300.0,
+   -2500.0
+  ],
+  "msl_yc": 320.0,
+  "msl_zc": 1450.0,
+  "msl_r_in": 25.0,
+  "msl_r_out": 28.5,
+  "lp_x": [
+   200.0,
+   2200.0
+  ],
+  "lp_yc": 0.0,
+  "lp_zc": 1650.0,
+  "lp_r_in": 276.0,
+  "lp_r_out": 280.0,
+  "gen_x": [
+   2400.0,
+   3200.0
+  ],
+  "gen_r": 160.0,
+  "pstb_x": [
+   -1200.0,
+   1200.0
+  ],
+  "pstb_y": [
+   2500.0,
+   3700.0
+  ],
+  "pstb_z": [
+   0.0,
+   1000.0
+  ],
+  "pst_x": [
+   -900.0,
+   900.0
+  ],
+  "pst_yc": 3100.0,
+  "pst_zc": 380.0,
+  "pst_r_in": 174.0,
+  "pst_r_out": 180.0
+ },
+ "cases": [
+  {
+   "case": "V1_open_point",
+   "kind": "POINT",
+   "variant": "open",
+   "type": "verif"
+  },
+  {
+   "case": "T_HP_Rv00",
+   "kind": "HP",
+   "variant": "Rv00",
+   "type": "prod",
+   "Rv": 0,
+   "Wv": 90,
+   "roof": "L",
+   "Rp": 60,
+   "Wp": 60
+  },
+  {
+   "case": "T_HP_Rv30",
+   "kind": "HP",
+   "variant": "Rv30",
+   "type": "prod",
+   "Rv": 30,
+   "Wv": 90,
+   "roof": "L",
+   "Rp": 60,
+   "Wp": 60
+  },
+  {
+   "case": "T_HP_Rv60",
+   "kind": "HP",
+   "variant": "base",
+   "type": "prod",
+   "Rv": 60,
+   "Wv": 90,
+   "roof": "L",
+   "Rp": 60,
+   "Wp": 60
+  },
+  {
+   "case": "T_HP_Rv90",
+   "kind": "HP",
+   "variant": "Rv90",
+   "type": "prod",
+   "Rv": 90,
+   "Wv": 90,
+   "roof": "L",
+   "Rp": 60,
+   "Wp": 60
+  },
+  {
+   "case": "T_MSR_Rv00",
+   "kind": "MSR",
+   "variant": "Rv00",
+   "type": "prod",
+   "Rv": 0,
+   "Wv": 90,
+   "roof": "L",
+   "Rp": 60,
+   "Wp": 60
+  },
+  {
+   "case": "T_MSR_Rv30",
+   "kind": "MSR",
+   "variant": "Rv30",
+   "type": "prod",
+   "Rv": 30,
+   "Wv": 90,
+   "roof": "L",
+   "Rp": 60,
+   "Wp": 60
+  },
+  {
+   "case": "T_MSR_Rv60",
+   "kind": "MSR",
+   "variant": "base",
+   "type": "prod",
+   "Rv": 60,
+   "Wv": 90,
+   "roof": "L",
+   "Rp": 60,
+   "Wp": 60
+  },
+  {
+   "case": "T_MSR_Rv90",
+   "kind": "MSR",
+   "variant": "Rv90",
+   "type": "prod",
+   "Rv": 90,
+   "Wv": 90,
+   "roof": "L",
+   "Rp": 60,
+   "Wp": 60
+  },
+  {
+   "case": "T_MSL_Rv00",
+   "kind": "MSL",
+   "variant": "Rv00",
+   "type": "prod",
+   "Rv": 0,
+   "Wv": 90,
+   "roof": "L",
+   "Rp": 60,
+   "Wp": 60
+  },
+  {
+   "case": "T_MSL_Rv30",
+   "kind": "MSL",
+   "variant": "Rv30",
+   "type": "prod",
+   "Rv": 30,
+   "Wv": 90,
+   "roof": "L",
+   "Rp": 60,
+   "Wp": 60
+  },
+  {
+   "case": "T_MSL_Rv60",
+   "kind": "MSL",
+   "variant": "base",
+   "type": "prod",
+   "Rv": 60,
+   "Wv": 90,
+   "roof": "L",
+   "Rp": 60,
+   "Wp": 60
+  },
+  {
+   "case": "T_MSL_Rv90",
+   "kind": "MSL",
+   "variant": "Rv90",
+   "type": "prod",
+   "Rv": 90,
+   "Wv": 90,
+   "roof": "L",
+   "Rp": 60,
+   "Wp": 60
+  },
+  {
+   "case": "T_HP_Rv60_Wv60",
+   "kind": "HP",
+   "variant": "Wv60",
+   "type": "prod",
+   "Rv": 60,
+   "Wv": 60,
+   "roof": "L",
+   "Rp": 60,
+   "Wp": 60
+  },
+  {
+   "case": "T_HP_Rv60_Wv120",
+   "kind": "HP",
+   "variant": "Wv120",
+   "type": "prod",
+   "Rv": 60,
+   "Wv": 120,
+   "roof": "L",
+   "Rp": 60,
+   "Wp": 60
+  },
+  {
+   "case": "T_HP_Rv00_roofH",
+   "kind": "HP",
+   "variant": "Rv00roofH",
+   "type": "prod",
+   "Rv": 0,
+   "Wv": 90,
+   "roof": "H",
+   "Rp": 60,
+   "Wp": 60
+  },
+  {
+   "case": "T_MSR_Rv00_roofH",
+   "kind": "MSR",
+   "variant": "Rv00roofH",
+   "type": "prod",
+   "Rv": 0,
+   "Wv": 90,
+   "roof": "H",
+   "Rp": 60,
+   "Wp": 60
+  },
+  {
+   "case": "T_LP_roofL",
+   "kind": "LP",
+   "variant": "base",
+   "type": "prod",
+   "Rv": 60,
+   "Wv": 90,
+   "roof": "L",
+   "Rp": 60,
+   "Wp": 60
+  },
+  {
+   "case": "T_LP_roofH",
+   "kind": "LP",
+   "variant": "Rv60roofH",
+   "type": "prod",
+   "Rv": 60,
+   "Wv": 90,
+   "roof": "H",
+   "Rp": 60,
+   "Wp": 60
+  },
+  {
+   "case": "P_PST_Rp30_Wp60",
+   "kind": "PST",
+   "variant": "Rp30",
+   "type": "prod",
+   "Rv": 60,
+   "Wv": 90,
+   "roof": "L",
+   "Rp": 30,
+   "Wp": 60
+  },
+  {
+   "case": "P_PST_Rp60_Wp60",
+   "kind": "PST",
+   "variant": "base",
+   "type": "prod",
+   "Rv": 60,
+   "Wv": 90,
+   "roof": "L",
+   "Rp": 60,
+   "Wp": 60
+  },
+  {
+   "case": "P_PST_Rp90_Wp60",
+   "kind": "PST",
+   "variant": "Rp90",
+   "type": "prod",
+   "Rv": 60,
+   "Wv": 90,
+   "roof": "L",
+   "Rp": 90,
+   "Wp": 60
+  },
+  {
+   "case": "P_PST_Rp60_Wp30",
+   "kind": "PST",
+   "variant": "Wp30",
+   "type": "prod",
+   "Rv": 60,
+   "Wv": 90,
+   "roof": "L",
+   "Rp": 60,
+   "Wp": 30
+  },
+  {
+   "case": "P_PST_Rp60_Wp90",
+   "kind": "PST",
+   "variant": "Wp90",
+   "type": "prod",
+   "Rv": 60,
+   "Wv": 90,
+   "roof": "L",
+   "Rp": 60,
+   "Wp": 90
+  },
+  {
+   "case": "P_PST_Rp90_Wp120",
+   "kind": "PST",
+   "variant": "Rp90Wp120",
+   "type": "prod",
+   "Rv": 60,
+   "Wv": 90,
+   "roof": "L",
+   "Rp": 90,
+   "Wp": 120
+  },
+  {
+   "case": "P_PST_Rp120_Wp120",
+   "kind": "PST",
+   "variant": "Rp120Wp120",
+   "type": "prod",
+   "Rv": 60,
+   "Wv": 90,
+   "roof": "L",
+   "Rp": 120,
+   "Wp": 120
+  },
+  {
+   "case": "T_LP_rho030",
+   "kind": "LP",
+   "variant": "LPrho030",
+   "type": "prod",
+   "Rv": 60,
+   "Wv": 90,
+   "roof": "L",
+   "Rp": 60,
+   "Wp": 60,
+   "lp_rho": 0.3
+  },
+  {
+   "case": "T_LP_TB90_roofH",
+   "kind": "LP",
+   "variant": "TB90roofH",
+   "type": "prod",
+   "Rv": 60,
+   "Wv": 90,
+   "roof": "H",
+   "Rp": 60,
+   "Wp": 60,
+   "tbw": 90
+  },
+  {
+   "case": "P_PST_rho065",
+   "kind": "PST",
+   "variant": "PSTrho065",
+   "type": "prod",
+   "Rv": 60,
+   "Wv": 90,
+   "roof": "L",
+   "Rp": 60,
+   "Wp": 60,
+   "pst_rho": 0.65
+  }
+ ],
+ "geotests": [
+  "G_base",
+  "G_Rv00",
+  "G_Rv30",
+  "G_Rv90",
+  "G_Wv60",
+  "G_Wv120",
+  "G_Rv60roofH",
+  "G_Rv00roofH",
+  "G_Rp30",
+  "G_Rp90",
+  "G_Wp30",
+  "G_Wp90",
+  "G_Rp90Wp120",
+  "G_Rp120Wp120",
+  "G_LPrho030",
+  "G_TB90roofH",
+  "G_PSTrho065"
+ ]
+}
